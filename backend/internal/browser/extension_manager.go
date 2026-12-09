@@ -59,7 +59,7 @@ func BuildChromeExtensionDownloadURL(extensionID string) string {
 	if normalizedID == "" {
 		return ""
 	}
-	return "https://clients2.google.com/service/update2/crx?response=redirect&prodversion=120.0.0.0&acceptformat=crx2,crx3&x=id%3D" + normalizedID + "%26installsource%3Dondemand%26uc"
+	return "https://clients2.google.com/service/update2/crx?response=redirect&prodversion=148.0.0.0&acceptformat=crx2,crx3&x=id%3D" + normalizedID + "%26installsource%3Dondemand%26uc"
 }
 
 func (m *Manager) LookupExtension(query string) (ExtensionLookupResult, error) {
